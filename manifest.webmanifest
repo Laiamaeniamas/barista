@@ -1,0 +1,19 @@
+{
+  "name": "Barista Atelier Studio — Calculadora de Café",
+  "short_name": "Barista Atelier",
+  "description": "Calculadora barista interactiva para Moka Italiana (1–12 tazas), Máquina Espresso (SCA) y filtrados con 44 recetas auditadas.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B0806",
+  "theme_color": "#0B0806",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
